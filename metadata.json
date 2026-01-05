@@ -1,0 +1,8 @@
+{
+  "name": "FÉNIX CRM MVP 2",
+  "description": "A private CRM for lead management, automated WhatsApp communication via YCloud, and production tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
